@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шифрування ChaCha20</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ChaCha20 Шифрування</h1>
+
+        <div class="alert" id="alert"></div>
+
+        <!-- Шифрування -->
+        <div class="section">
+            <div class="section-title">Шифрування</div>
+            <textarea id="plaintext" placeholder="Введіть текст для шифрування..."></textarea>
+            <input type="password" id="encryptKey" placeholder="Ключ шифрування">
+            <button onclick="encrypt()">Зашифрувати</button>
+            <div id="encryptOutput" style="margin-top: 15px; color: #2c5aa0; font-size: 0.85em; font-style: italic;">Зашифрований текст з'явиться тут...</div>
+        </div>
+
+        <!-- Розшифрування -->
+        <div class="section">
+            <div class="section-title">Розшифрування</div>
+            <textarea id="ciphertext" placeholder="Введіть шифрований текст..."></textarea>
+            <input type="password" id="decryptKey" placeholder="Ключ для розшифрування">
+            <button onclick="decrypt()">Розшифрувати</button>
+            <div id="decryptOutput" style="margin-top: 15px; color: #2c5aa0; font-size: 0.85em; font-style: italic;">Розшифрований текст з'явиться тут...</div>
+        </div>
+
+        <!-- Консоль процесу -->
+        <div class="console-box">
+            <div class="console-title">Консоль процесу</div>
+            <div class="console-output" id="console">Очікування операції шифрування...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
